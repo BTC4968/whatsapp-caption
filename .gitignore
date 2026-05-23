@@ -7,6 +7,13 @@ venv/
 *.egg-info/
 dist/
 build/
-models/
 *.log
+
+# Local app data (models, DB, secrets) — keep example config only
+data/*
+!data/.gitkeep
+!data/config.example.json
+
+# Legacy paths
+models/
 .wacap/
