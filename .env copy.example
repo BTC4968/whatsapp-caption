@@ -1,0 +1,2 @@
+# Copy to .env or set in Windows Environment Variables (do not commit real keys).
+GROQ_API_KEY=gsk_your_key_here

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wacap"
+version = "0.1.0"
+description = "Local live captions for WhatsApp audio via system loopback"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pyaudiowpatch>=0.2.12.6",
+  "vosk>=0.3.45",
+  "numpy>=1.26.0",
+  "pystray>=0.19.5",
+  "Pillow>=10.0.0",
+  "psutil>=5.9.0",
+  "pywin32>=306; sys_platform == 'win32'",
+  "groq>=0.11.0",
+]
+
+[project.scripts]
+wacap = "wacap.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

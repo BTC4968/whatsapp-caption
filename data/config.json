@@ -1,0 +1,27 @@
+{
+  "require_whatsapp_focus": false,
+  "always_listen": true,
+  "vad_aggressiveness": 2,
+  "utterance_silence_ms": 800,
+  "speech_start_ms": 200,
+  "show_overlay": true,
+  "overlay_max_lines": 5,
+  "overlay_lines_trim": 2,
+  "model_name": "vosk-model-small-en-us-0.15",
+  "model_url": "https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip",
+  "sample_rate": 16000,
+  "capture_chunk_frames": 1024,
+  "browser_processes": [
+    "chrome.exe",
+    "msedge.exe",
+    "firefox.exe",
+    "brave.exe"
+  ],
+  "whatsapp_title_hints": [
+    "whatsapp",
+    "web.whatsapp"
+  ],
+  "groq_enabled": false,
+  "groq_api_key": "",
+  "groq_model": "llama-3.1-8b-instant"
+}
